@@ -32,3 +32,34 @@
     assets:balance:patreon                    4.60 USD
     expenses:fee:platform                     0.40 USD
     income:donation:patreon                  -5.00 USD
+
+2026-04-30 * Patreon | Donations
+    assets:balance:patreon                    4.60 USD
+    expenses:fee:platform                     0.40 USD
+    income:donation:patreon                  -5.00 USD
+
+2026-05-31 * Patreon | Donations
+    assets:balance:patreon                    4.47 USD
+    expenses:fee:payment                      0.13 USD
+    expenses:fee:platform                     0.40 USD
+    income:donation:patreon                  -5.00 USD
+
+2026-06-30 * Patreon | Donations
+    assets:balance:patreon                    4.16 USD
+    expenses:fee:payment                      0.44 USD
+    expenses:fee:platform                     0.40 USD
+    income:donation:patreon                  -5.00 USD
+
+2026-07-31 * Patreon | Donations
+    assets:balance:patreon                    4.15 USD
+    expenses:fee:payment                      0.45 USD
+    expenses:fee:platform                     0.40 USD
+    income:donation:patreon                  -5.00 USD
+
+2026-10-26 * Cloudflare | williampierce.io
+    expenses:marketing:domain                50.00 USD
+    liabilities:payable:william_pierce
+
+2026-11-30 * Anthropic | Claude Pro
+    expenses:development:tool:llm            20.00 USD
+    liabilities:payable:william_pierce      -20.00 USD
